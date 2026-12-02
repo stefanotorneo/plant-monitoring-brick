@@ -1,5 +1,5 @@
 id: stefanotorneo:plant_monitoring
-version: 2.0.0
+version: 2.0.1
 name: Plant Monitoring
 description: Monitors the environmental conditions for plant care, including light levels.
 category: miscellaneous
