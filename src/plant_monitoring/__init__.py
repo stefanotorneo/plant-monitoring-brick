@@ -1,7 +1,5 @@
 """Plant Monitoring brick: checks light levels for plant care."""
 
-__version__ = "1.1.0"
-
 LIGHT_THRESHOLD = 300
 
 
